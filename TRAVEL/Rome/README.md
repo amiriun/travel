@@ -1,45 +1,46 @@
-# Rome, Italy — 3-Day Couple's Travel Plan
-### Spring (April–May) | Mid-Range Budget | Walking + Public Transit
+# Rome Trip Plan — April 17–20, 2026
 
----
-
-## Trip at a Glance
+## Quick Stats
 
 | | |
 |---|---|
-| **Destination** | Rome (Roma), Italy |
-| **Duration** | 3 days / 3 nights |
-| **Travel Month** | April–May (Spring) |
-| **Travelers** | 2 adults (couple) |
-| **Budget Tier** | Mid-range (€80–€200/night hotel) |
-| **Transport** | Walking + Metro/Bus |
-| **Estimated Total** | ~€1,200–€1,300 for 2 people |
-| **Best Currency** | Euro (€) |
+| **Destination** | Rome, Italy |
+| **Arrival** | April 17, 2026 · 15:00 · Fiumicino Airport (FCO) |
+| **Departure** | April 20, 2026 · 18:50 · Fiumicino Airport (FCO) |
+| **Accommodation** | Via Luchino dal Verme 4, 00176 Roma (Pigneto/Prenestino) |
+| **Estimated Budget** | ~€315–380 per person (excl. accommodation) |
+| **Season** | Late April — post-Easter, spring bloom, azaleas on Spanish Steps |
 
 ---
 
-## Itinerary Overview
+## Itinerary at a Glance
 
-| Day | Theme | Highlights |
-|-----|-------|-----------|
-| **Day 1** | Ancient Rome & the Baroque Core | Colosseum, Roman Forum, Pantheon, Piazza Navona, Trastevere dinner |
-| **Day 2** | Vatican & Papal Rome | Vatican Museums, Sistine Chapel, St. Peter's, Castel Sant'Angelo, Spanish Steps |
-| **Day 3** | Art, Gardens & Golden Hour | Borghese Gallery, Villa Borghese, Aventine Hill, Trevi Fountain |
+| Day | Date | Theme | Highlights |
+|-----|------|-------|-----------|
+| Day 1 | Fri Apr 17 | Arrival + Pigneto | Settle in, explore neighborhood, aperitivo at Necci |
+| Day 2 | Sat Apr 18 | Ancient Rome + Trastevere | Colosseum, Roman Forum, Aventine Keyhole, Trastevere dinner |
+| Day 3 | Sun Apr 19 | Historic Center + Borghese | Trevi at dawn, Spanish Steps (azaleas!), Borghese Gallery, Pantheon, Piazza Navona |
+| Day 4 | Mon Apr 20 | Vatican + Departure | Vatican Museums, Sistine Chapel, St. Peter's, flight home |
+
+> **Critical:** Vatican Museums are **closed on Sundays** — Vatican is scheduled for Monday morning before departure.
 
 ---
 
-## Budget Summary (2 People, 3 Days)
+## Pre-Trip Booking Checklist
 
-| Category | Estimated Cost |
-|----------|---------------|
-| Accommodation (3 nights) | €390 |
-| Food & Drink | €378 |
-| Local Transport | €57 (incl. airport transfers) |
-| Attractions | ~€145 |
-| SIM Card | €25 |
-| Souvenirs | €80 |
-| Travel Insurance | €100 |
-| **Grand Total** | **~€1,175–€1,300** |
+Book these **now** — they sell out weeks in advance:
+
+| | Attraction | Site |
+|---|---|---|
+| [ ] | Colosseum + Forum (SUPER ticket) | coopculture.it |
+| [ ] | Vatican Museums + Sistine Chapel | museivaticani.va |
+| [ ] | Galleria Borghese | galleriaborghese.beniculturali.it |
+| [ ] | Pantheon | museiitaliani.cultura.gov.it |
+| [ ] | Leonardo Express arrival (Apr 17) | trenitalia.com |
+| [ ] | Leonardo Express departure (Apr 20, ~16:15) | trenitalia.com |
+| [ ] | Armando al Pantheon (dinner) | armandoalpantheon.it |
+| [ ] | Da Enzo al 29 (dinner) | daenzotrastevere.com |
+| [ ] | Flavio al Velavevodetto (dinner) | velavevodetto.it |
 
 ---
 
@@ -47,35 +48,23 @@
 
 | File | Contents |
 |------|---------|
-| [itinerary.md](itinerary.md) | Day-by-day plan with timings, costs, and tips |
-| [food_guide.md](food_guide.md) | Signature dishes, restaurant picks, markets, etiquette |
-| [hotel_recommendations.md](hotel_recommendations.md) | 5 hotel options with pros/cons and booking links |
-| [transportation.md](transportation.md) | Airport transfers, getting around, transport passes |
-| [safety_and_tips.md](safety_and_tips.md) | Scams, weather, packing, visa, phrases, emergency numbers |
-| [budget_summary.md](budget_summary.md) | Full itemized budget, currency guide, money-saving tips |
+| [itinerary.md](itinerary.md) | Day-by-day plan with timings, transit, and tips |
+| [food_guide.md](food_guide.md) | Signature dishes, restaurants, markets, gelato, coffee |
+| [transportation.md](transportation.md) | Airport transfers, metro, buses, passes, apps |
+| [safety_and_tips.md](safety_and_tips.md) | Scam warnings, weather, packing, etiquette, emergency info |
+| [budget_summary.md](budget_summary.md) | Itemized budget, currency guide, money-saving tips |
 | [quick_reference.md](quick_reference.md) | One-page cheat sheet for on-the-go use |
-| [sources/bibliography.md](sources/bibliography.md) | All research sources by topic |
+| [sources/bibliography.md](sources/bibliography.md) | All source URLs by topic |
 
 ---
 
-## Must-Book Before You Go
+## Key Numbers
 
-| What | When to Book | Where | Cost |
-|------|-------------|-------|------|
-| Colosseum + Roman Forum + Palatine | 30 days ahead | colosseo.it | €18/person |
-| Vatican Museums + Sistine Chapel | 60 days ahead | museivaticani.va | €25/person |
-| Galleria Borghese | ASAP (sells out fast) | galleriaborghese.cultura.gov.it | €18/person |
-| Pantheon | Recommended | pantheonrome.it | €5/person |
-| Hotel | 6–8 weeks ahead | See hotel_recommendations.md | €80–€200/night |
-
-> **Easter warning:** If your trip includes April 5, 2026 (Easter), the Vatican and Colosseum sell out weeks in advance. Book everything as early as possible.
-
----
-
-## Seasonal Highlights for Spring
-
-- **Spanish Steps Azaleas** — Late April to early May: 250 pots of pink and white azaleas cascade down the 135 steps
-- **Carciofi alla Giudia** — Roman violet artichokes are at peak season April–May; order them everywhere
-- **Natale di Roma** — April 17–21: Rome's birthday celebration with free events at Circus Maximus and the Forum
-- **Roseto Comunale** — Rome's rose garden opens ~April 21 on Aventine Hill (free, 1,100+ rose species)
-- **Pantheon Light Beam** — April 21 at exactly noon: the oculus light illuminates the main entrance portal
+| | |
+|---|---|
+| **General Emergency (Italy)** | 112 |
+| **Ambulance** | 118 |
+| **Airbnb address (for taxi)** | Via Luchino dal Verme 4, 00176 Roma |
+| **Nearest Metro** | Pigneto (Line C) |
+| **Airport taxi (FCO → Rome)** | €48 flat (within Aurelian Walls) / ~€60 to Pigneto |
+| **Leonardo Express** | €14 · FCO → Termini · 32 min |

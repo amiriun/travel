@@ -1,130 +1,159 @@
-# Rome Quick Reference — One-Page Cheat Sheet
+# Quick Reference — Rome, April 17–20, 2026
+
+**Print or screenshot this page before departure.**
+
+---
+
+## Your Details
+
+| | |
+|---|---|
+| **Airbnb** | Via Luchino dal Verme 4, 00176 Roma RM (Pigneto) |
+| **Nearest Metro** | Pigneto (Line C) |
+| **Arrival** | Apr 17 · 15:00 · FCO Terminal 3 |
+| **Departure** | Apr 20 · 18:50 · FCO · **LEAVE AIRBNB BY 15:30** |
 
 ---
 
 ## Emergency Numbers
 
-| Service | Number |
-|---------|--------|
-| General Emergency (EU) | **112** |
+| | |
+|---|---|
+| **General Emergency** | **112** |
+| **Ambulance** | **118** |
 | Police | 113 |
-| Ambulance | 118 |
-| Fire | 115 |
-
-**US Embassy Rome:** +39 06-46741 | Via Vittorio Veneto 121
-**UK Embassy Rome:** +39 06 4220 0001 | Via XX Settembre 80
-**Australian Embassy Rome:** +39 06 8527 21 | Via Antonio Bosio 5
+| US Embassy Rome | +39 06 4674-1 |
+| British Embassy Rome | +39 06 4220 0001 |
+| Rome City Info / Taxi | 060609 |
 
 ---
 
-## Key Transport
+## Airport Transfers
 
-| Journey | Best Option | Cost |
-|---------|------------|------|
-| Fiumicino Airport → City | Leonardo Express train | €14/person |
-| Ciampino Airport → City | Shuttle bus | €6/person |
-| Taxi (Fiumicino, flat rate) | Official white taxi | €55/cab |
-| Metro single ride | BIT ticket or tap card | €1.50 |
-| 3-day transit pass | ATAC 72H pass | €18/person |
-| Taxi app (no surge) | itTaxi or FREE NOW | meter only |
+**Arrival (Apr 17):**
+FCO → Leonardo Express (€14, 32 min) → Roma Termini → Metro C (€1.50, 1 stop) → **Pigneto** → walk 5 min
 
-> Standard Uber is NOT available in Rome. Use itTaxi or FREE NOW.
+**Departure (Apr 20):**
+**LEAVE AIRBNB BY 15:30**
+Pigneto Metro C → Termini (~10 min) → Leonardo Express 16:15 (€14) → FCO ~16:47
 
 ---
 
-## Attractions (Pre-Book Online!)
+## Daily Itinerary Summary
 
-| Site | Cost | Book At |
-|------|------|---------|
-| Colosseum + Forum + Palatine Hill | €18/person | colosseo.it |
-| Vatican Museums + Sistine Chapel | €25/person | museivaticani.va |
-| Galleria Borghese | €18/person | galleriaborghese.cultura.gov.it |
-| Pantheon | €5/person | pantheonrome.it |
-| St. Peter's Basilica | FREE (dome: €8–€10) | — |
-| Castel Sant'Angelo | €15/person | — |
-| Trevi Fountain | €2/person | — |
+| Day | What | Key Times |
+|-----|------|-----------|
+| **Apr 17 (Fri)** | Arrive FCO · settle in · Pigneto walk + aperitivo at Necci | Land 15:00, free ~17:00 |
+| **Apr 18 (Sat)** | Colosseum (SUPER) · Roman Forum · Aventine Keyhole · Trastevere dinner | Leave Pigneto 07:45 |
+| **Apr 19 (Sun)** | Trevi at dawn · Spanish Steps (azaleas!) · Borghese · Pantheon · Campo/Ghetto | Leave Pigneto 07:30 |
+| **Apr 20 (Mon)** | Vatican · St. Peter's · departure | Vatican 08:00 · **LEAVE 15:30** |
 
----
-
-## Food & Drink Prices
-
-| Item | Price |
-|------|-------|
-| Espresso (standing at bar) | €1.20–€1.50 |
-| Cappuccino (breakfast only) | €1.50–€2 |
-| Gelato (neighborhood shop) | €2.50–€3.50 |
-| Pizza al taglio (slice) | €3–€5 |
-| Trattoria dinner for 2 (with wine) | €50–€80 |
-| House carafe of wine | €8–€15 |
-| Bottled water at restaurant | €2–€3 |
-| Coperto (cover charge/person) | €1.50–€3 |
-
-> Never order a cappuccino after lunch or dinner — espresso only. Tipping is not expected but rounding up is appreciated.
+> **Vatican Museums CLOSED Sundays** → scheduled Monday morning before flight
 
 ---
 
-## Essential Italian Phrases
+## Pre-Trip Booking Checklist
 
-| Italian | Pronunciation | Meaning |
-|---------|--------------|---------|
-| Buongiorno | Bwon-JOR-no | Good morning/day |
-| Buonasera | Bwona-SAY-ra | Good evening |
-| Per favore | Pair fa-VO-ray | Please |
-| Grazie | GRAT-see-ay | Thank you |
-| Scusi | SKOO-zee | Excuse me |
-| Dov'è il bagno? | Do-VAY eel BAN-yo | Where is the bathroom? |
-| Un tavolo per due | Oon TA-vo-lo pair DOO-ay | A table for two |
-| Il conto, per favore | Eel KON-to | The bill, please |
-| Vorrei… | Vor-RAY | I would like… |
-| Quanto costa? | KWAN-to KOS-ta | How much? |
-| Parla inglese? | PAR-la een-GLAY-zay | Do you speak English? |
-| Aiuto! | Ah-YOO-to | Help! |
+| | Attraction | Site |
+|---|---|---|
+| [ ] | **Colosseum SUPER** (Apr 18, first slot) | coopculture.it |
+| [ ] | **Vatican Museums** (Apr 20, 8:00 AM) | museivaticani.va |
+| [ ] | **Borghese Gallery** (Apr 19, 9:00 AM) | galleriaborghese.beniculturali.it |
+| [ ] | **Pantheon** (Apr 19, ~13:30) | museiitaliani.cultura.gov.it |
+| [ ] | **Leonardo Express arrival** (Apr 17, ~16:00) | trenitalia.com |
+| [ ] | **Leonardo Express departure** (Apr 20, 16:15) | trenitalia.com |
+| [ ] | **Da Enzo al 29** (dinner Apr 18) | daenzotrastevere.com |
+| [ ] | **Flavio al Velavevodetto** (dinner Apr 19) | velavevodetto.it |
 
 ---
 
-## Practical Details
+## Transit Quick Guide
 
-| Detail | Info |
-|--------|------|
-| Currency | Euro (€) |
-| Power outlet | Type L (3-pin), 230V |
-| US adapter needed? | Yes (Type L or C adapter) |
-| UK adapter needed? | Yes (Type L or C adapter) |
-| Drinking water | Safe from tap; free nasoni street fountains everywhere |
-| Tipping | Not mandatory; round up or 5–10% if exceptional |
-| Visa (US/UK/AUS) | Not required; 90-day Schengen limit |
-| Language | Italian; English widely spoken in tourist areas |
-
----
-
-## Top Scam Alerts
-
-- **Friendship bracelets / rose "gifts":** Keep walking, hands in pockets
-- **Fake gladiators at Colosseum:** Agree price before any photo
-- **Bus 64 (Termini→Vatican):** Pickpocket hotspot; use Metro Line A instead
-- **Restaurant touts:** If someone is standing outside waving a menu, walk past
-- **Fake ticket sellers:** Only buy at official websites listed above
+| Need | How | Cost |
+|------|-----|------|
+| Pigneto → Termini | Metro C (1 stop) or Tram 14 / Bus 105 | €1.50 |
+| Termini → Colosseum | Metro B (2 stops → Colosseo) | €1.50 |
+| Termini → Vatican | Metro A → Ottaviano (5 stops) | €1.50 |
+| Termini → Spanish Steps | Metro A → Spagna (4 stops) | €1.50 |
+| Termini → Trevi Fountain | Metro A → Barberini + 5 min walk | €1.50 |
+| Pantheon / Piazza Navona | Bus 62/87 from Termini | €1.50 |
+| Any late-night return | itTaxi app | ~€12–20 |
+| 72H unlimited transit | ATAC pass | €22 |
 
 ---
 
-## Best Apps to Download Before You Go
+## Must-Order Food in April
 
-| App | Purpose |
-|-----|---------|
-| Google Maps (offline Rome) | Navigation |
-| itTaxi / FREE NOW | Taxis |
-| TheFork / OpenTable | Restaurant reservations |
-| Trenitalia | Train tickets |
-| ATAC Roma | Bus/metro routes |
+- **Carciofi alla giudia** — peak season, order at every opportunity
+- **Cacio e pepe / carbonara** — the quintessential Roman pastas
+- **Vignarola** — spring artichoke + fava + pea stew (April only)
+- **Supplì al telefono** — fried rice ball, Rome's street food staple
+- **Pizza bianca** at Forno Campo de' Fiori — warm from the wood oven
 
 ---
 
-## Currency Quick Reference
+## Coffee Rules
 
-| Your Currency | Rough Guide |
-|--------------|------------|
-| $1 USD | ≈ €0.87 |
-| £1 GBP | ≈ €1.15 |
-| $1 AUD | ≈ €0.57 |
+- "Un caffè" = espresso · stand at bar · €1.00–1.50
+- Cappuccino before 11 AM only
+- "Il conto, per favore" to get your bill
+- "Acqua del rubinetto, per favore" = free tap water
 
-> Always pay in EUR, never in your home currency (avoid Dynamic Currency Conversion). Best rates: ATM (Bancomat) or Wise/Revolut card.
+---
+
+## Tipping
+
+Not obligatory. €1–2/person for a good meal. Cash only.
+Check bill for coperto (€1–3/person — normal cover charge, not a tip).
+
+---
+
+## Key Italian Phrases
+
+| Phrase | Italian |
+|--------|---------|
+| Hello / Good day | Buongiorno |
+| Good evening | Buonasera |
+| Please | Per favore |
+| Thank you | Grazie |
+| Excuse me | Scusi |
+| The bill, please | Il conto, per favore |
+| Where is...? | Dov'è...? |
+| How much? | Quanto costa? |
+| Tap water, please | Acqua del rubinetto, per favore |
+| Help! | Aiuto! |
+
+---
+
+## Scam Alerts
+
+- Decline anyone offering to tie a bracelet on your wrist
+- Don't stop for unsolicited map-holders
+- Only white official taxis (at ranks or via itTaxi app)
+- Book Colosseum tickets at **coopculture.it** only — never from street sellers
+- Bags on front at all times on Metro and buses
+
+---
+
+## Practical
+
+| | |
+|---|---|
+| Power adapter | Type C/F/L · 230V |
+| Tap water | Safe to drink · Free at nasoni fountains throughout Rome |
+| SIM card | Buy in city (€10–15, 200GB) — not at airport |
+| Offline maps | Download Google Maps for Rome before departure |
+| Nearest hospital | Ospedale Sandro Pertini · Via dei Monti Tiburtini 385 |
+
+---
+
+## Budget at a Glance (Per Person)
+
+| | |
+|---|---|
+| Attractions | ~€85 |
+| Airport + local transport | ~€53 |
+| Food & Drink | ~€165 |
+| Misc | ~€45 |
+| **Total** | **~€348** |
+| With 15% buffer | **~€400** |
